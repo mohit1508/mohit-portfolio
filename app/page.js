@@ -8,7 +8,7 @@ import Social from "@/components/Social";
 // import Stats from "@/components/Stats";
 
 const Home = () => {
-  const resume_address = "https://drive.google.com/file/d/14_QxZ7MgsvpjDV35ZICmumktyG_CZ5Js/view";
+  const resume_address = "https://drive.google.com/file/d/1CrGvXFkJqaaY14jQbIlDoj2RX3LBlyLK/view";
   return (
     <section className="h-full">
       <div className="container mx-auto">

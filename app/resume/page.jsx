@@ -31,7 +31,7 @@ const about = {
     info: [
         {
             fieldName: "Professional experience",
-            fieldValue: "4+ Years"
+            fieldValue: "6+ Years"
         },
         {
             fieldName: "Nationality",
@@ -59,8 +59,8 @@ const experience = {
     description: "I have 6+ years of professional experience as a software developer where I worked in the development of scalable, secure, and optimized web applications, decreasing transaction processing time, resulting an increase in user engagement.",
     items: [
         {
-            company: "Infosys",
-            position: "Specialist Programmer",
+            company: "DTCC",
+            position: "Software Engineer",
             duration: "06/2025 - Present",
         },
         {
@@ -130,20 +130,20 @@ const skills = {
     description: "",
     skillList: [
         {
-            icon: <SiJavascript />,
-            name: "javascript",
-        },
-        {
             icon: <SiTypescript />,
             name: "typescript",
         },
         {
-            icon: <FaReact />,
-            name: "react.js",
+            icon: <SiJavascript />,
+            name: "javascript",
         },
         {
             icon: <SiNextdotjs />,
             name: "next.js",
+        },
+        {
+            icon: <FaReact />,
+            name: "react.js",
         },
         {
             icon: <FaNodeJs />,
